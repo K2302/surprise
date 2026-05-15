@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#fbf9f6] text-[#2d2a26] font-sans antialiased selection:bg-[#d8a7a7] selection:text-white;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .safe-area-padding {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
