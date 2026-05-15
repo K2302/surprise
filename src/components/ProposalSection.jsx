@@ -6,9 +6,9 @@ const noButtonTexts = [
   "Are you sure?",
   "Think again",
   "Wrong button",
-  "Try the other one",
-  "Maybe coffee first?",
-  "I will bring dessert",
+  "Please reconsider",
+  "I promise to be good",
+  "I'll do the dishes forever",
   "Fine, yes"
 ];
 
@@ -72,10 +72,10 @@ export default function ProposalSection({ onAccept }) {
       ref={containerRef}
     >
       <h2 className="text-2xl text-gray-500 mb-4 font-light tracking-wide">
-        I wanted to ask you something.
+        I have one last question for you.
       </h2>
-      <h1 className="text-3xl md:text-4xl font-medium text-textPrimary mb-12 max-w-xl leading-tight px-4">
-        Would you let me take you out for coffee or dinner this weekend?
+      <h1 className="text-4xl md:text-5xl font-medium text-textPrimary mb-12 max-w-xl leading-tight px-4">
+        Will you marry me?
       </h1>
 
       <div className="flex flex-wrap items-center justify-center gap-4 relative w-full h-[100px]">
@@ -83,7 +83,7 @@ export default function ProposalSection({ onAccept }) {
           onClick={onAccept}
           className="px-8 py-3 bg-textPrimary text-bgPrimary rounded-full hover:bg-black transition-colors font-medium shadow-md whitespace-nowrap z-10 relative"
         >
-          Yes, tell me the plan
+          Yes, I will
         </button>
 
         <button

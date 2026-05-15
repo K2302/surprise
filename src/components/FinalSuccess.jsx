@@ -19,18 +19,18 @@ export default function FinalSuccess() {
       </motion.div>
 
       <h2 className="text-3xl font-medium text-textPrimary mb-8">
-        Good choice.
+        You've made me the happiest person.
       </h2>
 
       <div className="space-y-3 mb-10 text-lg font-light text-gray-700">
-        <p>I will plan something nice.</p>
-        <p>You just bring your smile.</p>
+        <p>I promise to love you forever.</p>
+        <p>And I'll still take you out for coffee.</p>
       </div>
 
       <div className="w-16 h-[1px] bg-[#e5e0d8] mb-8"></div>
 
       <h3 className="text-xl font-medium text-textPrimary mb-12">
-        Coffee first, dinner after?
+        Here is to our forever.
       </h3>
 
       <div className="space-y-2 mt-auto pt-8">
